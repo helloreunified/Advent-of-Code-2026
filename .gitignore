@@ -1,0 +1,9 @@
+# Secrets
+.env
+.env.*
+
+# Allow an example template
+!.env.example
+
+# Rust build output
+/target/
